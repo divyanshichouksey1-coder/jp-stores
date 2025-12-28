@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Jost:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-crisp-ivory text-royal-emerald font-sans antialiased;
+    margin: 0;
+    min-height: 100vh;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+  
+  * {
+    @apply border-royal-emerald/10;
+  }
+}
+
+@layer utilities {
+  .glassmorphism {
+    background: rgba(252, 251, 244, 0.85);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(4, 57, 39, 0.1);
+  }
+  
+  .glassmorphism-dark {
+    background: rgba(4, 57, 39, 0.7);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  }
+  
+  .premium-gradient {
+    background: linear-gradient(135deg, #043927 0%, #065a3f 50%, #087a57 100%);
+  }
+  
+  .gold-gradient {
+    background: linear-gradient(135deg, #D4AF37 0%, #F4D03F 50%, #F7DC6F 100%);
+  }
+  
+  .text-gradient {
+    background: linear-gradient(135deg, #D4AF37 0%, #F4D03F 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .premium-shadow {
+    box-shadow: 0 20px 60px -15px rgba(4, 57, 39, 0.3), 0 0 0 1px rgba(212, 175, 55, 0.1);
+  }
+  
+  .premium-shadow-lg {
+    box-shadow: 0 25px 80px -20px rgba(4, 57, 39, 0.4), 0 0 0 1px rgba(212, 175, 55, 0.15);
+  }
+  
+  .luxury-border {
+    position: relative;
+  }
+  
+  .luxury-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.5), rgba(212, 175, 55, 0.1));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+  }
+}
